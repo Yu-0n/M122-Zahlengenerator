@@ -4,6 +4,11 @@ function Write-GeradeZahlen {
         [int]$anzahl
     )
 
-    Write-Host "Write-GeradeZahlen($anzahl) wurde noch nicht implementiert" # Hier kommt der Generator hin und ersetzt diese Zeile
+     For ($i =1; $i -le $anzahl; $i++){
+    $gz = $i *2
+    write-Host $gz
+     }
 
 }
+
+
