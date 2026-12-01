@@ -1,15 +1,14 @@
-function Write-PrimeNumbers {
-    param (
-        [int]$anzahl
-    )
-    function Is-Prime {
+function Write-Primzahlen {
+    [int]$anzahl
 
-        param (
-            [int]$num
-        )
-
+    for (){
         
     }
 
+    $output = 1
+    while ($output -le $anzahl) {
+        Write-Output $Primzahl
+        $output++
+    }
+    
 }
-
