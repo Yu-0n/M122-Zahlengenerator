@@ -1,6 +1,6 @@
-# Zahlenreihengenerator
+# Zahlen-Reihengenerator
 
-Der Zahlenreihengenerator ist ein PowerShell-Programm mit einem Menü. Darin wählt man eine Zahlenreihe aus und gibt an, wie viele Zahlen ausgegeben werden sollen.
+Der Zahlen-Reihengenerator ist ein PowerShell-Programm mit einem Menü. Darin wählt man eine Zahlenreihe aus und gibt an, wie viele Zahlen ausgegeben werden sollen.
 
 Die Gruppen 1 bis 4 programmieren je **einen** Generator. Gruppe 5 programmiert den Launcher (`Launcher.ps1`), der alle Generatoren lädt und über das Menü aufruft. Die Gruppen arbeiten gleichzeitig. Damit am Schluss alles zusammenpasst, halten sich alle an dieselben Vorgaben.
 
